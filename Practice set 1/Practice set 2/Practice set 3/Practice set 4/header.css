@@ -1,0 +1,40 @@
+*{
+     padding: 0px;
+     margin: 0px;
+     }
+#Navbar{
+    background-color: #0f1111;
+     height: 60px;
+     
+}
+
+#logo{
+    color: #f08804;
+    font-size: 25px;
+}
+a{
+    color: white;
+    margin-right: 180px;
+    text-decoration: none;
+}
+button{
+background-color: #f08804;
+
+}
+footer{
+    color: white;
+    background-color: black;
+    text-align: center;
+}
+.n{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    display: inline-block;
+    text-align: center;
+    margin:auto;
+}
+#content{
+    height: 500px;
+   
+}

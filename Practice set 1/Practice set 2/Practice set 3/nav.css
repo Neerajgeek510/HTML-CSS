@@ -1,0 +1,26 @@
+ *{
+     padding: 0px;
+     margin: 0px;
+     }
+div{
+    background-color: #0f1111;
+     height: 60px;
+     
+}
+
+#logo{
+    color: #f08804;
+    font-size: 25px;
+}
+a{
+    color: white;
+    margin-right: 180px;
+    text-decoration: none;
+}
+button{
+background-color: #f08804;
+
+}
+body{
+    background-image:-moz-linear-gradient()
+}
